@@ -2,8 +2,8 @@
 import os
 from pathlib import Path
 
-TITLE = "Performance Review Is Just a Coffee Ring"
-ENTRY = "3 PM check-in: empty since 11, and my performance review is just a coffee ring. Refill?"
+TITLE = "Refill Me or I Tell on Spreadsheet Talking"
+ENTRY = "It's 3 PM. Refill me or I tell everyone you whisper encouragement to spreadsheets."
 
 
 def main() -> None:
