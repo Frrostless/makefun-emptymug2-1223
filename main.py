@@ -2,8 +2,8 @@
 import os
 from pathlib import Path
 
-TITLE = "Refill Me or I Tell on Spreadsheet Talking"
-ENTRY = "It's 3 PM. Refill me or I tell everyone you whisper encouragement to spreadsheets."
+TITLE = "Coffee Ring Goes to HR as Evidence"
+ENTRY = "It's 3 PM. Empty since 11:17 — refill me, or this coffee ring goes to HR as evidence."
 
 
 def main() -> None:
